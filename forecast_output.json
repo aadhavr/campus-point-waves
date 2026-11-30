@@ -1,25 +1,30 @@
 {
-  "generated_at": "2026-11-30T01:41:04.921375+00:00",
+  "generated_at": "2026-11-30T10:44:05.641692+00:00",
   "current": {
-    "time": "2026-11-30T00:00:00+00:00",
-    "Hs_mop_raw": 0.469,
-    "Hs_corrected": 0.525,
+    "time": "2026-11-30T09:00:00+00:00",
+    "Hs_mop_raw": 0.53,
+    "Hs_corrected": 0.565,
     "confidence": "MEDIUM",
-    "bin": "NW  (290\u2013330\u00b0)",
-    "scale_factor": 1.1175,
+    "bin": "W   (230\u2013260\u00b0)",
+    "scale_factor": 1.0669,
     "harvest": {
-      "time": "2026-11-30T01:00:00+00:00",
-      "Hs": 1.52,
-      "Dp": 300.3
+      "time": "2026-11-30T10:00:00+00:00",
+      "Hs": 1.88,
+      "Dp": 256.7
     },
     "tide": {
-      "tide_height_m": 0.75,
-      "tide_trend": "falling",
+      "tide_height_m": 1.64,
+      "tide_trend": "rising",
       "next_high_m": 1.29,
       "next_high_t": "2026-11-30 11:17",
-      "next_low_m": -0.12,
-      "next_low_t": "2026-11-30 04:07"
+      "next_low_m": 0.84,
+      "next_low_t": "2026-11-30 16:19"
     },
-    "wind": null
+    "wind": {
+      "wind_speed_ms": 2.6,
+      "wind_dir_deg": 53,
+      "wind_gust_ms": 4.2,
+      "wind_class": "offshore"
+    }
   }
 }
