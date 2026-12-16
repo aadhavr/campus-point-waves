@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T16:24:57.898543+00:00",
+  "generated_at": "2026-12-16T23:16:40.309058+00:00",
   "current": {
-    "time": "2026-12-16T15:00:00+00:00",
-    "Hs_mop_raw": 0.199,
-    "Hs_corrected": 0.222,
+    "time": "2026-12-16T21:00:00+00:00",
+    "Hs_mop_raw": 0.216,
+    "Hs_corrected": 0.241,
     "confidence": "MEDIUM",
     "bin": "NW  (290\u2013330\u00b0)",
     "scale_factor": 1.1175,
@@ -13,18 +13,18 @@
       "Dp": 304.5
     },
     "tide": {
-      "tide_height_m": 1.15,
+      "tide_height_m": 1.31,
       "tide_trend": "falling",
-      "next_high_m": 1.06,
-      "next_high_t": "2026-12-16 21:47",
-      "next_low_m": 0.83,
-      "next_low_t": "2026-12-16 17:06"
+      "next_high_m": 1.35,
+      "next_high_t": "2026-12-17 12:00",
+      "next_low_m": 0.3,
+      "next_low_t": "2026-12-17 04:45"
     },
     "wind": {
-      "wind_speed_ms": 0.9,
-      "wind_dir_deg": 359,
-      "wind_gust_ms": 1.5,
-      "wind_class": "sideshore-N"
+      "wind_speed_ms": 2.1,
+      "wind_dir_deg": 237,
+      "wind_gust_ms": 2.7,
+      "wind_class": "onshore"
     }
   }
 }
